@@ -91,7 +91,7 @@ export default function ResourcesPage() {
             <p className="mt-3 text-sm leading-7 text-brand-muted">
               Supported living, community participation, and employment supports for people with intellectual and developmental disabilities in Knoxville, Tennessee. Tennessee&rsquo;s provider directory lists it as serving Anderson, Blount, Knox, Loudon, and Sevier counties.
             </p>
-            <a href="https://unitycaretn.com/services" className={`mt-3 inline-flex text-sm ${linkClass}`}>Unity Care&rsquo;s I/DD services in Knoxville, Tennessee</a>
+            <a href="https://unitycareknoxville.com/services" className={`mt-3 inline-flex text-sm ${linkClass}`}>Unity Care&rsquo;s I/DD services in Knoxville, Tennessee</a>
           </Card>
           <Card interactive={false} className="h-full">
             <h3 className="font-semibold text-brand-ink">Lighthouse Rehabilitation Center</h3>
